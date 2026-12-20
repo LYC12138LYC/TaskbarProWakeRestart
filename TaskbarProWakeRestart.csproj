@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>TaskbarProWakeRestart</AssemblyName>
+    <RootNamespace>TaskbarProWakeRestart</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Taskbar Transparent Pro 休眠唤醒重启设置</AssemblyTitle>
+    <Product>TaskbarPro Wake Restart</Product>
+    <Description>在睡眠或休眠唤醒后自动重启 Taskbar Transparent Pro</Description>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+</Project>
